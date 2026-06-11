@@ -53,7 +53,7 @@
     "select2": "^4.1.0-rc.0",
     "sharp": "^0.33.5",
     "sitemap-webpack-plugin": "^1.1.1",
-    "svg-spritemap-webpack-plugin": "^4.3.2",
+    "svg-spritemap-webpack-plugin": "^5.1.4",
     "svgo-loader": "^3.0.0",
     "terser-webpack-plugin": "^5.2.4",
     "van11y-accessible-simple-tooltip-aria": "^3.0.0",
